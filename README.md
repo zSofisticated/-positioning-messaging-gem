@@ -2,7 +2,7 @@
 
 Builds a specific, defensible **positioning statement and messaging house** — anchored against the real alternatives your buyer would otherwise choose — then stress-tests it against five pass/fail checks before anyone writes outreach, ads or a landing page from it.
 
-**Companion repos:** [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem) · [cold-outreach-personalizer](https://github.com/zSofisticated/cold-outreach-personalizer) · [linkedin-content-scorer](https://github.com/zSofisticated/linkedin-content-scorer)
+**Companion repos:** [value-proposition-gem](https://github.com/zSofisticated/value-proposition-gem) · [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem) · [cold-outreach-personalizer](https://github.com/zSofisticated/cold-outreach-personalizer) · [linkedin-content-scorer](https://github.com/zSofisticated/linkedin-content-scorer)
 
 ---
 
@@ -49,8 +49,9 @@ Anything that fails goes back to the step responsible and is re-scored.
 
 1. **Positioning & Messaging Gem (this repo)** — defines *what* you say
 2. **[ICP Gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem)** — defines *who* is worth pursuing
-3. **[Cold Outreach Personalizer](https://github.com/zSofisticated/cold-outreach-personalizer)** — turns GO leads into personalised first lines
-4. **[LinkedIn Content Scorer](https://github.com/zSofisticated/linkedin-content-scorer)** — checks posts against your positioning before they go out
+3. **[Value Proposition Builder](https://github.com/zSofisticated/value-proposition-gem)** — turns the positioning into quantified value for each buyer and partner
+4. **[Cold Outreach Personalizer](https://github.com/zSofisticated/cold-outreach-personalizer)** — turns GO leads into personalised first lines
+5. **[LinkedIn Content Scorer](https://github.com/zSofisticated/linkedin-content-scorer)** — checks posts against your positioning before they go out
 
 ---
 
